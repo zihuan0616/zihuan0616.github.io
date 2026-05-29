@@ -1,0 +1,10 @@
+title: My GitHub Page
+description: A simple Jekyll website hosted on GitHub Pages
+baseurl: ""
+url: "https://zihuan0616.github.io"
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
